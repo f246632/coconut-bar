@@ -1,0 +1,105 @@
+{
+  "categories": [
+    {
+      "name": "Signature Cocktails",
+      "items": [
+        {
+          "name": "Coconut Dream",
+          "description": "Tropical rum blend with fresh coconut and exotic fruits",
+          "price": "€9.50"
+        },
+        {
+          "name": "Berlin Sunset",
+          "description": "Vodka, passion fruit, and prosecco",
+          "price": "€10.00"
+        },
+        {
+          "name": "Hellersdorf Mule",
+          "description": "Gin, ginger beer, lime, and fresh herbs",
+          "price": "€9.00"
+        }
+      ]
+    },
+    {
+      "name": "Classic Cocktails",
+      "items": [
+        {
+          "name": "Mojito",
+          "description": "White rum, fresh mint, lime, and soda",
+          "price": "€8.50"
+        },
+        {
+          "name": "Aperol Spritz",
+          "description": "Aperol, prosecco, and soda",
+          "price": "€8.00"
+        },
+        {
+          "name": "Caipirinha",
+          "description": "Cachaça, lime, and brown sugar",
+          "price": "€8.50"
+        }
+      ]
+    },
+    {
+      "name": "Premium Spirits",
+      "items": [
+        {
+          "name": "Whiskey Selection",
+          "description": "Choice of premium whiskeys and bourbons",
+          "price": "from €7.00"
+        },
+        {
+          "name": "Gin Collection",
+          "description": "International and local craft gins",
+          "price": "from €6.50"
+        },
+        {
+          "name": "Rum Varieties",
+          "description": "Caribbean and specialty rums",
+          "price": "from €6.50"
+        }
+      ]
+    },
+    {
+      "name": "Wine & Beer",
+      "items": [
+        {
+          "name": "House Wine",
+          "description": "Red, white, or rosé - glass",
+          "price": "€5.50"
+        },
+        {
+          "name": "Premium Wines",
+          "description": "Selected international wines",
+          "price": "from €6.50"
+        },
+        {
+          "name": "Draft Beer",
+          "description": "Local and international beers",
+          "price": "€4.50"
+        }
+      ]
+    },
+    {
+      "name": "Snacks",
+      "items": [
+        {
+          "name": "Tapas Plate",
+          "description": "Selection of Spanish-style appetizers",
+          "price": "€12.00"
+        },
+        {
+          "name": "Cheese & Crackers",
+          "description": "Artisan cheese selection with crackers",
+          "price": "€10.00"
+        },
+        {
+          "name": "Olives & Nuts",
+          "description": "Mixed Mediterranean olives and roasted nuts",
+          "price": "€7.00"
+        }
+      ]
+    }
+  ],
+  "special_notes": "Average price per person: €10-20. Menu items may vary. Please ask staff for daily specials."
+}

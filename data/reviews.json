@@ -1,0 +1,32 @@
+{
+  "google_rating": "4.1/5",
+  "total_reviews": "Multiple reviews",
+  "source": "Google Maps & Restaurant Guru",
+  "reviews": [
+    {
+      "author": "Restaurant Patron",
+      "rating": 5,
+      "text": "The staff is well-trained and provides prompt service. Great atmosphere and friendly team.",
+      "date": "2024"
+    },
+    {
+      "author": "Local Visitor",
+      "rating": 4,
+      "text": "Pleasant atmosphere to experience beauty and relaxation while enjoying quality drinks. Prices are reasonable at €10-20 per person.",
+      "date": "2024"
+    },
+    {
+      "author": "Berlin Guest",
+      "rating": 4,
+      "text": "Nice cocktail bar in Hellersdorf with good spirits and wines. The service is excellent and the atmosphere is welcoming.",
+      "date": "2024"
+    }
+  ],
+  "highlights": [
+    "Well-trained staff",
+    "Prompt service",
+    "Pleasant atmosphere",
+    "Quality cocktails and spirits",
+    "Reasonable pricing (€10-20 per person)"
+  ]
+}

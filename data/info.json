@@ -1,0 +1,45 @@
+{
+  "name": "Coconut Bar",
+  "tagline": "Your Tropical Escape in Berlin Hellersdorf",
+  "category": "Cocktail Bar & Lounge",
+  "address": {
+    "street": "Stendaler Str. 25",
+    "city": "Berlin",
+    "postal_code": "12627",
+    "district": "Hellersdorf",
+    "full": "Stendaler Str. 25, 12627 Berlin"
+  },
+  "contact": {
+    "phone": "030 20078886",
+    "phone_formatted": "+49 30 20078886",
+    "email": "info@coconutbar-berlin.de"
+  },
+  "hours": {
+    "note": "Please call for current opening hours",
+    "typical": "Evening hours - Perfect for after-work drinks and weekend relaxation"
+  },
+  "social_media": {
+    "facebook": "https://www.facebook.com/CoconutCafeBarLounge/",
+    "instagram": "https://www.instagram.com/explore/locations/392449225/coconut-cafe-bar-lounge/"
+  },
+  "google_maps": "https://www.google.com/maps/place/Coconut+Bar/@52.5380617,13.6174738,17z/data=!3m1!4b1!4m6!3m5!1s0x47a84a34e6008df9:0x42f074d07a709a16",
+  "description": "Coconut Bar is your tropical oasis in the heart of Berlin Hellersdorf. We specialize in expertly crafted cocktails, premium spirits, and select wines in a warm, welcoming atmosphere. Whether you're looking for after-work drinks with colleagues or a relaxing weekend evening with friends, our well-trained staff provides prompt, friendly service to make every visit memorable.",
+  "features": [
+    "Expert Mixologists",
+    "Premium Spirits Collection",
+    "Cozy Atmosphere",
+    "Friendly Service",
+    "Quality Wines",
+    "Fine Snacks",
+    "Perfect for Groups",
+    "Cocktail Specialties"
+  ],
+  "atmosphere": "Combining tropical vibes with Berlin charm, Coconut Bar offers a pleasant escape where you can enjoy quality drinks in a beautifully designed space. Our bar creates the perfect balance between casual comfort and sophisticated style.",
+  "specialties": [
+    "Signature Coconut Cocktails",
+    "Premium Whiskey Selection",
+    "Craft Gin & Tonics",
+    "Fine Wine Selection",
+    "Spanish-Style Tapas"
+  ]
+}
